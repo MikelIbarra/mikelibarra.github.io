@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Pokerron">
+<meta property="og:description" content="Invitación · Invitation · Einladung">
+<title>Pokerron</title>
+<link rel="icon" href="icon.svg">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #06160d;
+    background-image: radial-gradient(circle at 50% 20%, #0f4a2c, #06160d 70%); color: #fff;
+    font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { width: 100%; max-width: 400px; }
+  img { width: 112px; height: 112px; border-radius: 24px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 16px 0 8px; text-wrap: balance; }
+  p { margin: 0 0 20px; color: #c2dfce; }
+  a.button { display: block; padding: 15px; margin-bottom: 12px; border-radius: 14px; text-decoration: none; font-weight: 600; }
+  a.main { background: #18f0ff; color: #03121e; }
+  a.second { border: 1px solid #ffd470; color: #ffd470; }
+  .note { padding: 12px 14px; border-radius: 12px; border: 1px solid #ffd470; color: #ffe9b8; font-size: 15px; }
+  .small { font-size: 14px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.svg" alt="">
+  <h1 id="title"></h1>
+  <p id="text"></p>
+  <a id="open" class="button main" hidden></a>
+  <a id="store" class="button second" hidden></a>
+  <p id="missing" class="note" hidden></p>
+  <p id="again" class="small" hidden></p>
+</main>
+<script>
+  // Al publicar la app, poner aquí sus direcciones. Mientras estén vacías, la página dice que aún no está.
+  // Android: https://play.google.com/store/apps/details?id=com.mikelibarra.pokerron
+  // iPhone:  https://apps.apple.com/app/idNUMERO
+  const ANDROID_STORE = '';
+  const IPHONE_STORE = '';
+
+  const TEXTS = {
+    es: {
+      title: 'Te han invitado a Pokerron', text: 'Abre la invitación en la app para entrar.',
+      open: 'Abrir en Pokerron', store: 'No tengo la app: descargar',
+      missing: 'Si no se abre, es que no tienes la app. Todavía no está en la tienda: pídesela a quien te ha invitado.',
+      again: 'Cuando la tengas instalada, vuelve a abrir esta invitación.',
+      computer: 'Abre este enlace en tu móvil para entrar.',
+      badTitle: 'Esta invitación no está completa', badText: 'Pide a quien te ha invitado que te mande otra vez el enlace.'
+    },
+    en: {
+      title: 'You are invited to Pokerron', text: 'Open the invitation in the app to join.',
+      open: 'Open in Pokerron', store: 'I don’t have the app: download',
+      missing: 'If it does not open, you do not have the app. It is not in the store yet: ask whoever invited you.',
+      again: 'Once it is installed, open this invitation again.',
+      computer: 'Open this link on your phone to join.',
+      badTitle: 'This invitation is incomplete', badText: 'Ask whoever invited you to send the link again.'
+    },
+    de: {
+      title: 'Du bist zu Pokerron eingeladen', text: 'Öffne die Einladung in der App, um beizutreten.',
+      open: 'In Pokerron öffnen', store: 'Ich habe die App nicht: herunterladen',
+      missing: 'Wenn sich nichts öffnet, fehlt dir die App. Sie ist noch nicht im Store: Frag die Person, die dich eingeladen hat.',
+      again: 'Öffne diese Einladung erneut, sobald die App installiert ist.',
+      computer: 'Öffne diesen Link auf deinem Handy, um beizutreten.',
+      badTitle: 'Diese Einladung ist unvollständig', badText: 'Bitte die Person, die dich eingeladen hat, den Link noch einmal zu senden.'
+    }
+  };
+
+  const language = (navigator.languages || [navigator.language]).map(l => l.slice(0, 2)).find(l => l in TEXTS) || 'en';
+  const t = TEXTS[language];
+  document.documentElement.lang = language;
+
+  const byId = id => document.getElementById(id);
+  const show = (id, text, href) => {
+    const element = byId(id);
+    element.textContent = text;
+    if (href) element.href = href;
+    element.hidden = false;
+  };
+
+  function render() {
+    for (const id of ['open', 'store', 'missing', 'again']) byId(id).hidden = true;
+
+    // El código va detrás de #, así que nunca llega al servidor de esta página
+    const token = location.hash.slice(1);
+    if (!/^[0-9a-f]{32}$/i.test(token)) {
+      show('title', t.badTitle);
+      show('text', t.badText);
+      return;
+    }
+
+    const isAndroid = /Android/i.test(navigator.userAgent);
+    // Un iPad se presenta como un Mac con pantalla táctil
+    const isApple = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    show('title', t.title);
+    show('text', isAndroid || isApple ? t.text : t.computer);
+    if (!isAndroid && !isApple) return;
+
+    const store = isAndroid ? ANDROID_STORE : IPHONE_STORE;
+    if (isAndroid) {
+      // Android abre la app si está instalada; si no, va solo a la tienda. Sin publicar no se nombra
+      // la app: Android iría a una página de la tienda que aún no existe.
+      const fallback = store ? `package=com.mikelibarra.pokerron;S.browser_fallback_url=${encodeURIComponent(store)};` : '';
+      show('open', t.open, `intent://open/${token}#Intent;scheme=pokerron-join;${fallback}end`);
+    } else {
+      show('open', t.open, `pokerron-join://open/${token}`);
+    }
+
+    if (store) {
+      show('store', t.store, store);
+      show('again', t.again);
+    } else {
+      show('missing', t.missing);
+    }
+  }
+
+  render();
+  addEventListener('hashchange', render);
+</script>
+</body>
+</html>

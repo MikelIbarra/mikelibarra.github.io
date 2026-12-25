@@ -1,0 +1,339 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="96" height="96" role="img" aria-label="Icono de la app POKERRON">
+  <defs>
+    <!-- Fondo de icono de app (azul marino profundo con resplandor cian) -->
+    <radialGradient id="appBg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#143A75" />
+      <stop offset="48%" stop-color="#091B3D" />
+      <stop offset="100%" stop-color="#040B1C" />
+    </radialGradient>
+
+    <radialGradient id="cyanAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#18F0FF" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#0088E6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0044AA" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Degradados de las cartas -->
+    <linearGradient id="cardFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#EDF7FC" />
+      <stop offset="100%" stop-color="#C8E1F0" />
+    </linearGradient>
+
+    <linearGradient id="darkSuit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A3C54" />
+      <stop offset="50%" stop-color="#111C2E" />
+      <stop offset="100%" stop-color="#070E1A" />
+    </linearGradient>
+
+    <linearGradient id="redSuit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A36" />
+      <stop offset="45%" stop-color="#E32419" />
+      <stop offset="100%" stop-color="#8C0D12" />
+    </linearGradient>
+
+    <!-- Forma de carta biselada -->
+    <path id="cardShape" d="M -62,-112 L 62,-112 L 74,-100 L 74,100 L 62,112 L -62,112 L -74,100 L -74,-100 Z" />
+    <clipPath id="cardClip">
+      <use href="#cardShape" />
+    </clipPath>
+
+    <!-- Letra A vectorial -->
+    <g id="letterA">
+      <path d="M 0,-18 L 13,16 L 17,16 L 17,20 L 4,20 L 4,16 L 7,16 L 4.5,9 L -4.5,9 L -7,16 L -4,16 L -4,20 L -17,20 L -17,16 L -13,16 Z M 0,-8 L -3.3,4 L 3.3,4 Z" />
+    </g>
+
+    <!-- Facetas sutiles sobre las cartas -->
+    <g id="cardFacets" clip-path="url(#cardClip)">
+      <polygon points="-74,-112 74,-112 20,-10 -74,30" fill="#FFFFFF" opacity="0.55" />
+      <polygon points="74,-112 74,112 20,-10" fill="#B5D7E8" opacity="0.34" />
+      <polygon points="-74,30 20,-10 -16,112 -74,112" fill="#A8CDE0" opacity="0.28" />
+      <path d="M -62,-112 L 62,-112 L 74,-100 L 74,100 L 62,112 L -62,112 L -74,100 L -74,-100 Z" fill="none" stroke="#FFFFFF" stroke-width="4.5" opacity="0.65" />
+    </g>
+
+    <!-- Silueta de las 4 cartas en abanico simétrico -->
+    <g id="fanSilhouette">
+      <use href="#cardShape" transform="translate(136, 252) rotate(-32)" />
+      <use href="#cardShape" transform="translate(376, 252) rotate(32)" />
+      <use href="#cardShape" transform="translate(194, 206) rotate(-14)" />
+      <use href="#cardShape" transform="translate(318, 206) rotate(14)" />
+    </g>
+
+    <!-- Degradados de la botella (pokerron_botella_v4) -->
+    <linearGradient id="glassShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#96FCFF" />
+      <stop offset="30%" stop-color="#20C9EB" />
+      <stop offset="70%" stop-color="#0D6DAE" />
+      <stop offset="100%" stop-color="#073566" />
+    </linearGradient>
+
+    <linearGradient id="glassCavity" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5CF0FA" />
+      <stop offset="45%" stop-color="#1996C7" />
+      <stop offset="100%" stop-color="#0B4C82" />
+    </linearGradient>
+
+    <linearGradient id="rumBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFA61A" />
+      <stop offset="30%" stop-color="#EB6A09" />
+      <stop offset="74%" stop-color="#B53804" />
+      <stop offset="100%" stop-color="#751E02" />
+    </linearGradient>
+
+    <linearGradient id="rumSurface" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD470" />
+      <stop offset="48%" stop-color="#FF9E1B" />
+      <stop offset="100%" stop-color="#CC5406" />
+    </linearGradient>
+
+    <linearGradient id="corkBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D49455" />
+      <stop offset="48%" stop-color="#A15C25" />
+      <stop offset="100%" stop-color="#612F0E" />
+    </linearGradient>
+
+    <linearGradient id="corkCrown" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5D39B" />
+      <stop offset="100%" stop-color="#CC904E" />
+    </linearGradient>
+
+    <linearGradient id="flagCloth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#323740" />
+      <stop offset="48%" stop-color="#1B1E24" />
+      <stop offset="100%" stop-color="#0E1014" />
+    </linearGradient>
+
+    <linearGradient id="leftEdgeShine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82" />
+      <stop offset="55%" stop-color="#96FCFF" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#20C9EB" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="shoulderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#7DF9FF" stop-opacity="0.06" />
+    </linearGradient>
+
+    <!-- Silueta de la botella gordita con cristal fino -->
+    <path id="bottleOutline" d="
+      M 204,48 L 244,38 L 268,38 L 308,48 L 298,94
+      L 318,104 L 318,130 L 302,140 L 304,174
+      L 382,212 L 402,242 L 380,446 L 362,466 L 314,484
+      L 198,484 L 150,466 L 132,446 L 110,242 L 130,212
+      L 208,174 L 210,140 L 194,130 L 194,104 L 214,94 Z
+    " />
+
+    <clipPath id="cavityClip">
+      <path d="
+        M 218,136 L 294,136 L 296,178 L 373,216 L 390,243
+        L 369,439 L 352,456 L 309,470 L 203,470 L 160,456 L 143,439
+        L 122,243 L 139,216 L 216,178 Z
+      " />
+    </clipPath>
+
+    <!-- Sombra suave para separar la botella de las cartas -->
+    <filter id="bottleShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#020814" flood-opacity="0.72" />
+    </filter>
+  </defs>
+
+  <!-- ==================== 1. FONDO DEL ICONO DE APP ==================== -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#appBg)" />
+  <g fill="#18F0FF" opacity="0.045">
+    <polygon points="256,260 40,0 160,0" />
+    <polygon points="256,260 352,0 472,0" />
+    <polygon points="256,260 512,180 512,320" />
+    <polygon points="256,260 0,180 0,320" />
+    <polygon points="256,260 120,512 240,512" />
+    <polygon points="256,260 272,512 392,512" />
+  </g>
+  <circle cx="256" cy="256" r="220" fill="url(#cyanAura)" />
+
+  <!-- Contenedor con margen de seguridad para esquinas redondeadas de Android/iOS -->
+  <g transform="translate(256, 258) scale(0.90) translate(-256, -264)">
+
+    <!-- ==================== 2. ABANICO DE CUATRO ASES DETRÁS ==================== -->
+    <!-- Filo exterior cian eléctrico unificado -->
+    <use href="#fanSilhouette" fill="none" stroke="#18F0FF" stroke-width="22" stroke-linejoin="miter" stroke-miterlimit="5" />
+    <!-- Contorno oscuro unificado -->
+    <use href="#fanSilhouette" fill="#06122E" stroke="#06122E" stroke-width="12" stroke-linejoin="miter" stroke-miterlimit="5" />
+
+    <!-- CARTA 1 (Exterior izquierda): AS DE PICAS -->
+    <g transform="translate(136, 252) rotate(-32)">
+      <use href="#cardShape" fill="url(#cardFace)" stroke="#06122E" stroke-width="9" stroke-linejoin="miter" />
+      <use href="#cardFacets" />
+      <path d="M -22,-98 L 54,-98 L 62,-90 L 62,90 L 54,98 L -54,98 L -62,90 L -62,-32" fill="none" stroke="#1E304A" stroke-width="2.8" />
+      <use href="#letterA" transform="translate(-45, -76) scale(0.86)" fill="#0E1A2B" />
+      <path d="M -45,-52 C -45,-52 -57,-40 -57,-34 C -57,-29 -53,-26 -49,-26 C -47,-26 -46,-27 -45,-29 L -48,-22 L -42,-22 L -45,-29 C -44,-27 -43,-26 -41,-26 C -37,-26 -33,-29 -33,-34 C -33,-40 -45,-52 -45,-52 Z" fill="#0E1A2B" />
+      <g transform="translate(-10, 14) scale(0.8)">
+        <path d="M 0,-56 L -38,-4 L -32,22 L -14,24 L -6,16 L -15,44 L 15,44 L 6,16 L 14,24 L 32,22 L 38,-4 Z" fill="url(#darkSuit)" stroke="#06122E" stroke-width="3" />
+        <polygon points="0,-56 -38,-4 -6,4 0,-18" fill="#3B516E" opacity="0.65" />
+      </g>
+    </g>
+
+    <!-- CARTA 4 (Exterior derecha): AS DE CORAZONES -->
+    <g transform="translate(376, 252) rotate(32)">
+      <use href="#cardShape" fill="url(#cardFace)" stroke="#06122E" stroke-width="9" stroke-linejoin="miter" />
+      <use href="#cardFacets" />
+      <path d="M 22,-98 L -54,-98 L -62,-90 L -62,90 L -54,98 L 54,98 L 62,90 L 62,-32" fill="none" stroke="#1E304A" stroke-width="2.8" />
+      <use href="#letterA" transform="translate(45, -76) scale(0.86)" fill="#D6281C" />
+      <path d="M 45,-26 L 34,-37 C 31,-41 31,-47 35,-50 C 39,-53 43,-51 45,-48 C 47,-51 51,-53 55,-50 C 59,-47 59,-41 56,-37 Z" fill="#D6281C" />
+      <g transform="translate(10, 14) scale(0.75)">
+        <polygon points="0,-24 -22,-48 -46,-36 -50,-8 -32,24 0,56 32,24 50,-8 46,-36 22,-48" fill="url(#redSuit)" stroke="#7A0B10" stroke-width="3.5" />
+        <polygon points="-22,-48 -46,-36 -28,-16 0,-24" fill="#FF8C66" />
+        <polygon points="-28,-16 0,-24 22,-48 26,-14 0,6" fill="#FF4B2B" />
+        <polygon points="0,6 32,24 0,56" fill="#820B10" />
+      </g>
+    </g>
+
+    <!-- CARTA 2 (Interior izquierda, delante de Picas): AS DE TRÉBOLES -->
+    <g transform="translate(194, 206) rotate(-14)">
+      <use href="#cardShape" fill="url(#cardFace)" stroke="#06122E" stroke-width="9" stroke-linejoin="miter" />
+      <use href="#cardFacets" />
+      <path d="M -22,-98 L 54,-98 L 62,-90 L 62,90 L 54,98 L -54,98 L -62,90 L -62,-32" fill="none" stroke="#1E304A" stroke-width="2.8" />
+      <use href="#letterA" transform="translate(-45, -76) scale(0.86)" fill="#0E1A2B" />
+      <g transform="translate(-45, -38) scale(0.76)" fill="#0E1A2B">
+        <circle cx="0" cy="-9" r="7.5" />
+        <circle cx="-8.5" cy="2" r="7.5" />
+        <circle cx="8.5" cy="2" r="7.5" />
+        <polygon points="0,0 -5,17 5,17" />
+      </g>
+      <g transform="translate(-4, 10) scale(0.78)">
+        <path d="M 0,-54 L -20,-42 L -20,-20 L -10,-8 L -28,-12 L -44,2 L -40,22 L -22,30 L -6,18 L -14,46 L 14,46 L 6,18 L 22,30 L 40,22 L 44,2 L 28,-12 L 10,-8 L 20,-20 L 20,-42 Z" fill="url(#darkSuit)" stroke="#06122E" stroke-width="3" />
+        <polygon points="0,-54 -20,-42 -20,-20 0,-18" fill="#3B516E" opacity="0.65" />
+      </g>
+    </g>
+
+    <!-- CARTA 3 (Interior derecha, delante de Corazones): AS DE DIAMANTES -->
+    <g transform="translate(318, 206) rotate(14)">
+      <use href="#cardShape" fill="url(#cardFace)" stroke="#06122E" stroke-width="9" stroke-linejoin="miter" />
+      <use href="#cardFacets" />
+      <path d="M 22,-98 L -54,-98 L -62,-90 L -62,90 L -54,98 L 54,98 L 62,90 L 62,-32" fill="none" stroke="#C92A1E" stroke-width="2.8" />
+      <use href="#letterA" transform="translate(45, -76) scale(0.86)" fill="#D6281C" />
+      <polygon points="45,-52 55,-38 45,-24 35,-38" fill="#D6281C" />
+      <g transform="translate(4, 10) scale(0.8)">
+        <polygon points="0,-58 42,0 0,58 -42,0" fill="url(#redSuit)" stroke="#8C0D12" stroke-width="3" />
+        <polygon points="0,-58 0,-4 -42,0" fill="#FF794D" opacity="0.82" />
+      </g>
+    </g>
+
+    <!-- ==================== 3. BOTELLA DE RON EN PRIMER PLANO ==================== -->
+    <g transform="translate(256, 290) scale(0.85) translate(-256, -261)" filter="url(#bottleShadow)">
+      <!-- Filo exterior cian eléctrico -->
+      <use href="#bottleOutline" fill="none" stroke="#18F0FF" stroke-width="24" stroke-linejoin="miter" stroke-miterlimit="5" />
+      <!-- Contorno grueso azul marino oscuro -->
+      <use href="#bottleOutline" fill="#06122E" stroke="#06122E" stroke-width="13" stroke-linejoin="miter" stroke-miterlimit="5" />
+
+      <!-- Carcasa exterior de cristal -->
+      <path d="
+        M 210,132 L 302,132 L 304,174 L 380,212 L 398,242
+        L 376,444 L 358,462 L 312,480 L 200,480 L 154,462 L 136,444
+        L 114,242 L 132,212 L 208,174 Z
+      " fill="url(#glassShell)" />
+
+      <!-- Cavidad interior amplia -->
+      <path d="
+        M 218,136 L 294,136 L 296,178 L 373,216 L 390,243
+        L 369,439 L 352,456 L 309,470 L 203,470 L 160,456 L 143,439
+        L 122,243 L 139,216 L 216,178 Z
+      " fill="url(#glassCavity)" />
+
+      <!-- Corcho visible en el cuello -->
+      <g clip-path="url(#cavityClip)">
+        <path d="M 222,124 L 290,124 L 284,162 L 228,162 Z" fill="#78421B" />
+        <polygon points="222,124 250,124 248,162 228,162" fill="#A86736" />
+        <polygon points="270,124 290,124 284,162 268,162" fill="#4A2309" />
+        <rect x="218" y="124" width="76" height="40" fill="#42E8F5" opacity="0.22" />
+      </g>
+
+      <!-- Líquido de ron ámbar -->
+      <g clip-path="url(#cavityClip)">
+        <path d="M 116,262 Q 256,236 396,262 L 396,476 L 116,476 Z" fill="url(#rumBody)" />
+        <path d="M 116,262 Q 256,236 396,262 Q 256,284 116,262 Z" fill="url(#rumSurface)" />
+        <path d="M 140,262 Q 256,245 372,262 Q 256,273 140,262 Z" fill="#FFE28F" opacity="0.45" />
+        <polygon points="143,439 204,424 308,428 369,439 352,456 309,470 203,470 160,456" fill="#FF9E1F" opacity="0.52" />
+        <polygon points="178,454 256,442 334,454 306,467 206,467" fill="#FFD166" opacity="0.46" />
+        <polygon points="122,262 152,272 164,442 143,439" fill="#FFFFFF" opacity="0.16" />
+        <polygon points="390,262 360,272 348,442 369,439" fill="#5E1502" opacity="0.34" />
+      </g>
+
+      <!-- Base fina de cristal -->
+      <polygon points="154,462 200,480 312,480 358,462 352,456 309,470 203,470 160,456" fill="#0B5085" />
+      <polygon points="200,480 212,470 300,470 312,480" fill="#22B4E0" opacity="0.72" />
+      <polygon points="224,473 256,471 288,473 278,478 234,478" fill="#E87A14" opacity="0.55" />
+
+      <!-- Facetas de cristal -->
+      <polygon points="132,212 208,174 222,184 184,238 118,242" fill="url(#shoulderGlow)" />
+      <polygon points="184,238 222,184 242,188 206,240" fill="#FFFFFF" opacity="0.45" />
+      <polygon points="380,212 304,174 290,184 328,238 394,242" fill="#073A6E" opacity="0.48" />
+      <polygon points="118,242 127,242 147,440 139,444" fill="url(#leftEdgeShine)" />
+      <polygon points="385,242 394,242 373,444 365,440" fill="#5CEBFF" opacity="0.34" />
+
+      <!-- Cuello / labio superior -->
+      <path d="M 194,104 L 214,94 L 298,94 L 318,104 L 318,130 L 300,140 L 212,140 L 194,130 Z" fill="#18A8D1" stroke="#06122E" stroke-width="5.5" stroke-linejoin="miter" />
+      <path d="M 200,106 L 256,115 L 312,106 L 312,120 L 256,129 L 200,120 Z" fill="#A6FCFF" opacity="0.72" />
+      <path d="M 200,120 L 256,129 L 312,120 L 312,129 L 256,136 L 200,129 Z" fill="#084375" opacity="0.7" />
+      <polygon points="214,104 234,108 230,136 210,132" fill="#FFFFFF" opacity="0.42" />
+
+      <!-- Corcho superior -->
+      <path d="M 204,48 L 244,38 L 268,38 L 308,48 L 298,96 L 256,103 L 214,96 Z" fill="url(#corkBody)" stroke="#06122E" stroke-width="5.5" stroke-linejoin="miter" />
+      <polygon points="208,49 244,41 268,41 304,49 280,62 232,62" fill="url(#corkCrown)" />
+      <polygon points="232,62 256,62 252,100 228,96" fill="#BA783C" />
+      <polygon points="280,62 304,50 295,94 274,98" fill="#54270A" opacity="0.72" />
+      <path d="M 226,56 L 244,50 L 235,62 L 238,88 L 230,62 Z" fill="#421D07" />
+      <path d="M 272,52 L 286,58 L 275,65 L 271,84 L 279,63 Z" fill="#421D07" />
+
+      <!-- Etiqueta de bandera pirata -->
+      <path d="M 136,294 L 172,290 L 184,398 L 144,408 L 154,371 L 144,366 L 156,344 Z" fill="#181B21" stroke="#06122E" stroke-width="5.5" stroke-linejoin="miter" />
+      <path d="M 376,294 L 340,290 L 328,398 L 368,408 L 356,348 Z" fill="#121419" stroke="#06122E" stroke-width="5.5" stroke-linejoin="miter" />
+      <polygon points="180,389 200,383 202,401 184,398" fill="#090A0D" />
+      <polygon points="332,389 312,383 310,401 328,398" fill="#090A0D" />
+
+      <path d="
+        M 166,278 Q 211,264 256,267 Q 301,270 346,276
+        L 334,396 Q 293,403 256,395 Q 219,387 178,396 Z
+      " fill="url(#flagCloth)" stroke="#06122E" stroke-width="6" stroke-linejoin="miter" />
+      <path d="M 174,282 Q 206,273 230,273 L 220,388 Q 200,388 184,392 Z" fill="#FFFFFF" opacity="0.065" />
+
+      <!-- Calavera y huesos cruzados -->
+      <g fill="#FFFFFF">
+        <g transform="rotate(24 256 363)">
+          <rect x="204" y="358" width="104" height="10.5" rx="3" />
+          <circle cx="203" cy="357.5" r="6.7" />
+          <circle cx="203" cy="368.5" r="6.7" />
+          <circle cx="309" cy="357.5" r="6.7" />
+          <circle cx="309" cy="368.5" r="6.7" />
+        </g>
+        <g transform="rotate(-24 256 363)">
+          <rect x="204" y="358" width="104" height="10.5" rx="3" />
+          <circle cx="203" cy="357.5" r="6.7" />
+          <circle cx="203" cy="368.5" r="6.7" />
+          <circle cx="309" cy="357.5" r="6.7" />
+          <circle cx="309" cy="368.5" r="6.7" />
+        </g>
+        <path d="
+          M 256,278
+          C 233,278 220,291 220,308
+          C 220,315 223,320 226,323
+          C 222,326 223,332 230,333
+          L 235,334 L 236,343 L 243,343 L 243,336 L 247,336 L 247,344
+          L 254,344 L 254,336 L 258,336 L 258,344 L 265,344 L 265,336
+          L 269,336 L 269,343 L 276,343 L 277,334
+          L 282,333 C 289,332 290,326 286,323
+          C 289,320 292,315 292,308
+          C 292,291 279,278 256,278 Z
+        " />
+      </g>
+
+      <g fill="#15181E">
+        <ellipse cx="242" cy="311" rx="9.2" ry="8" transform="rotate(8 242 311)" />
+        <ellipse cx="270" cy="311" rx="9.2" ry="8" transform="rotate(-8 270 311)" />
+        <path d="M 256,316 L 251,327 Q 256,324 261,327 Z" />
+      </g>
+
+      <!-- Destello sutil en el hombro izquierdo -->
+      <polygon points="180,214 185,234 180,256 175,234" fill="#FFFFFF" opacity="0.86" />
+      <polygon points="162,234 180,230 198,234 180,238" fill="#FFFFFF" opacity="0.76" />
+    </g>
+  </g>
+</svg>

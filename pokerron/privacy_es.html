@@ -14,7 +14,7 @@ li { margin-bottom: 8px; }
 </head>
 <body>
 <h1>Política de privacidad de Pokerron</h1>
-<p class="date">Última actualización: 1 de enero de 2027</p>
+<p class="date">Última actualización: 2 de enero de 2027</p>
 <p>Pokerron sirve para apuntar partidas de póker entre amigos y compras compartidas, y para saber quién debe cuánto a quién. La app <strong>no permite apostar, no mueve dinero y no hace pagos</strong>: solo lleva la cuenta. Está pensada para personas adultas.</p>
 <h2>Quién es responsable</h2>
 <p>Mikel Ibarra. Para cualquier pregunta sobre tus datos escribe a <strong>pokerronv2@gmail.com</strong>.</p>
@@ -22,11 +22,13 @@ li { margin-bottom: 8px; }
 <ul>
 <li><strong>Tu cuenta:</strong> correo electrónico y, si entras con Google o Apple, el nombre y la foto que nos den. La contraseña se guarda cifrada y nadie puede leerla.</li>
 <li><strong>Tu perfil:</strong> usuario, nombre en la mesa, foto e idioma. De la foto se quitan la ubicación y los demás datos ocultos antes de subirla.</li>
-<li><strong>Lo que apuntas:</strong> clubes, partidas, fichas, compras, deudas y los nombres de invitados que escribas. En cada compra se guarda también quién añade, cambia o borra algo y cuándo; solo lo ven quienes están en ella y se borra con la compra. De ahí salen tus estadísticas. Si se borra una partida o una compra terminada, se guarda tu resultado hasta que lo borres tú. También se guarda cuándo llegan a tu móvil las deudas y los pagos; solo lo ven quienes están en esa partida, compra o pago y sus admins.</li>
+<li><strong>Lo que apuntas:</strong> clubes, partidas, fichas, compras con sus conceptos y quién participa en cada uno, deudas y los nombres de invitados que escribas. En cada compra se guarda también quién añade, cambia o borra algo y cuándo; solo lo ven quienes están en ella y se borra con la compra. De ahí salen tus estadísticas. Si se borra una partida o una compra terminada, se guarda tu resultado hasta que lo borres tú. También se guarda cuándo llegan a tu móvil las deudas y los pagos; solo lo ven quienes están en esa partida, compra o pago y sus admins.</li>
 <li><strong>Datos técnicos:</strong> el servidor registra durante un tiempo limitado las conexiones, con su dirección IP, por seguridad.</li>
 <li><strong>Tus comentarios:</strong> si nos envías una idea, un fallo o un comentario desde Info, se guarda lo que escribas con tu nombre, el número interno de tu cuenta, la versión de la app y el modelo del teléfono y su sistema. Solo los leemos nosotros, para mejorar la app. Nos llega también una copia por correo, sin tu nombre.</li>
 <li><strong>Informes de fallo:</strong> si la app se cierra sola o algo falla de verdad, nos envía un informe sin preguntar. Puedes quitarlo cuando quieras en Ajustes, con «Enviar los fallos», y entonces no se envía ninguno. Llevan el fallo, cuántas veces ha pasado, los pasos justo antes en la app, la versión, el modelo del teléfono y su sistema, idioma y zona horaria, y el número interno de tu cuenta. Quedarse sin conexión no se envía como fallo, aunque puede salir entre esos pasos. Están hechos para no llevar nombres, correos ni importes. Nos llega también un resumen por correo, con el fallo, la versión y el modelo del teléfono.</li>
-<li><strong>La cámara:</strong> al escanear un QR para unirte solo se usa para leerlo. No se guarda ni se envía ninguna imagen. En Android la abre el lector de códigos de Google, que recibe datos técnicos de su uso, como el modelo del teléfono, la versión de la app, un identificador del dispositivo y los errores.</li>
+<li><strong>La foto de una cuenta:</strong> si escaneas la cuenta de una compra, con la cámara o con una foto que elijas, el texto se lee en tu móvil. La foto no se envía y se borra al terminar, salvo que actives «Guardar también la foto»: entonces es la foto de esa compra, como en el punto siguiente. Solo se guardan los conceptos y los precios que quedan en la lista. En Android, la ventana de escanear y el lector son de Google (ML Kit), que recibe datos técnicos de su uso, como el modelo del teléfono, la versión de la app, un identificador y los errores, pero no la foto ni lo que pone.</li>
+<li><strong>Las fotos de las compras:</strong> si añades una foto a una compra, se guarda en el servidor, sin su ubicación ni los demás datos ocultos. Solo se sube si la añades tú. Se borra una semana después de terminar la lista, o antes si alguien la quita, si se borra la compra o si quien la subió borra su cuenta. En Android, la ventana para hacerla es la misma de Google que al escanear una cuenta. El archivo puede tardar hasta un día más en desaparecer del servidor.</li>
+<li><strong>La cámara para el QR:</strong> al escanear un QR para unirte solo se usa para leerlo. No se guarda ni se envía ninguna imagen. En Android la abre el lector de códigos de Google, que recibe datos técnicos de su uso, como el modelo del teléfono, la versión de la app, un identificador del dispositivo y los errores.</li>
 </ul>
 <p>No hay anuncios, ni seguimiento, ni estadísticas de uso. Tus datos no se venden.</p>
 <h2>Para qué se usan</h2>
@@ -36,10 +38,12 @@ li { margin-bottom: 8px; }
 <li>Las demás personas con cuenta en la app pueden ver tu usuario, tu nombre en la mesa y tu foto. La foto tiene una dirección pública en internet, difícil de adivinar.</li>
 <li>Tus estadísticas solo las ves tú.</li>
 <li>Tus partidas, compras y deudas las ven quienes participan y los miembros del club.</li>
+<li>Las fotos de las compras las ven solo las personas de esa lista que tengan cuenta. No tienen una dirección pública. Si alguien nos avisa de una foto, la miramos para decidir si hay que quitarla.</li>
 <li>Otra persona puede encontrarte para invitarte si escribe tu usuario o tu correo exactos. Tu correo no se le muestra. Quien abre una invitación tuya ve tu nombre en la mesa o tu usuario.</li>
 <li>Los correos con tus comentarios y los resúmenes de los fallos nos llegan a través de Resend y de Gmail, de Google. No llevan tu nombre ni tu correo, salvo que los escribas tú en el comentario. Puedes pedirnos que los borremos.</li>
 <li>Los datos se guardan en los servidores de Supabase, que los trata por encargo nuestro. Google y Apple intervienen al entrar solo si usas su cuenta. Si alguno los trata fuera de la Unión Europea, lo hace con las garantías que exige la ley.</li>
 <li>En Android, los avisos de partidas, buy-ins, deudas nuevas, pagos y peticiones llegan a tu móvil a través de Firebase, de Google. Google recibe un identificador de tu móvil y lo que dice el aviso: quién lo ha hecho, el nombre de la partida o de la compra y el importe. Guardamos ese identificador mientras tengas la sesión abierta.</li>
+<li>En iPhone, esos mismos avisos llegan a través de Apple, que recibe un identificador de tu móvil y el texto del aviso. Guardamos ese identificador, el idioma de la app y tu zona horaria mientras tengas la sesión abierta, para escribir el aviso en tu idioma y con tu hora.</li>
 </ul>
 <h2>Cuánto tiempo</h2>
 <p>Mientras tengas la cuenta. Las copias de seguridad del servidor pueden conservarlos un tiempo limitado después. Los informes de fallo se borran a los 30 días, o antes si borras la cuenta.</p>

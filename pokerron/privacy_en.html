@@ -14,7 +14,7 @@ li { margin-bottom: 8px; }
 </head>
 <body>
 <h1>Pokerron privacy policy</h1>
-<p class="date">Last updated: 1 January 2027</p>
+<p class="date">Last updated: 2 January 2027</p>
 <p>Pokerron keeps track of home poker games between friends and of shared purchases, and works out who owes what to whom. The app <strong>does not allow betting, does not move money and makes no payments</strong>: it only keeps the accounts. It is meant for adults.</p>
 <h2>Who is responsible</h2>
 <p>Mikel Ibarra. For any question about your data, write to <strong>pokerronv2@gmail.com</strong>.</p>
@@ -22,11 +22,13 @@ li { margin-bottom: 8px; }
 <ul>
 <li><strong>Your account:</strong> email address and, if you sign in with Google or Apple, the name and photo they give us. The password is stored encrypted and nobody can read it.</li>
 <li><strong>Your profile:</strong> username, name at the table, photo and language. The location and other hidden data are taken out of the photo before it is uploaded.</li>
-<li><strong>What you enter:</strong> clubs, games, buy-ins, purchases, debts and the names of any guests you type. Each purchase also keeps who adds, changes or deletes something and when; only the people in it can see this, and it is deleted with the purchase. Your statistics come from there. If a finished game or purchase is deleted, your result is kept until you delete it. The app also keeps when debts and payments reach your phone; only the people in that game, purchase or payment and its admins can see this.</li>
+<li><strong>What you enter:</strong> clubs, games, buy-ins, purchases with their items and who shares each one, debts and the names of any guests you type. Each purchase also keeps who adds, changes or deletes something and when; only the people in it can see this, and it is deleted with the purchase. Your statistics come from there. If a finished game or purchase is deleted, your result is kept until you delete it. The app also keeps when debts and payments reach your phone; only the people in that game, purchase or payment and its admins can see this.</li>
 <li><strong>Technical data:</strong> for security, the server keeps a log of connections, with their IP address, for a limited time.</li>
 <li><strong>Your feedback:</strong> if you send us an idea, a problem or a comment from Info, what you write is stored with your name, the internal number of your account, the version of the app and the model of the phone and its system. Only we read it, to improve the app. We also get a copy by email, without your name.</li>
 <li><strong>Failure reports:</strong> if the app closes on its own or something really fails, it sends us a report without asking. You can turn it off at any time in Settings, with “Send the failures”, and then none is sent. They have the failure, how many times it has happened, the steps in the app just before, the version, the model of the phone and its system, language and time zone, and the internal number of your account. Losing the connection is not sent as a failure, although it can appear among those steps. They are made to leave out names, emails and amounts. We also get a summary by email, with the failure, the version and the model of the phone.</li>
-<li><strong>The camera:</strong> when you scan a QR code to join, it is only used to read it. No image is stored or sent. On Android it is opened by Google's code scanner, which receives technical data about its use, such as the phone model, the app version, a device identifier and any errors.</li>
+<li><strong>The photo of a bill:</strong> if you scan the bill of a purchase, with the camera or with a photo you choose, the text is read on your phone. The photo is not sent and is deleted afterwards, unless you turn on “Keep the photo too”: then it is the photo of that purchase, as in the next point. Only the items and prices that stay in the list are kept. On Android, the scanning window and the reader are from Google (ML Kit), which receives technical data about their use, such as the phone model, the app version, an identifier and any errors, but not the photo or what it says.</li>
+<li><strong>The photos of purchases:</strong> if you add a photo to a purchase, it is stored on the server, without its location or other hidden data. It is only uploaded if you add it. It is deleted a week after the list is finished, or earlier if somebody removes it, if the purchase is deleted or if whoever uploaded it deletes their account. On Android, the window to take it is the same one from Google as when scanning a bill. The file may take up to one more day to disappear from the server.</li>
+<li><strong>The camera for a QR code:</strong> when you scan a QR code to join, it is only used to read it. No image is stored or sent. On Android it is opened by Google's code scanner, which receives technical data about its use, such as the phone model, the app version, a device identifier and any errors.</li>
 </ul>
 <p>There are no ads, no tracking and no usage statistics. Your data is not sold.</p>
 <h2>What it is used for</h2>
@@ -36,10 +38,12 @@ li { margin-bottom: 8px; }
 <li>Other people with an account in the app can see your username, your name at the table and your photo. The photo has a public internet address that is hard to guess.</li>
 <li>Only you can see your statistics.</li>
 <li>Your games, purchases and debts can be seen by the people taking part and by the members of the club.</li>
+<li>The photos of purchases can only be seen by the people in that list who have an account. They have no public address. If somebody reports a photo to us, we look at it to decide whether it has to be removed.</li>
 <li>Someone can find you to invite you by typing your exact username or email. Your email is not shown to them. Whoever opens an invitation of yours sees your name at the table or your username.</li>
 <li>The emails with your feedback and the summaries of the failures reach us through Resend and through Gmail, by Google. They do not have your name or your email, unless you write them in the feedback yourself. You can ask us to delete them.</li>
 <li>The data is stored on the servers of Supabase, which processes it on our behalf. Google and Apple are involved in signing in only if you use their account. If any of them processes it outside the European Union, it does so with the safeguards the law requires.</li>
 <li>On Android, the notices of games, buy-ins, new debts, payments and requests reach your phone through Firebase, by Google. Google receives an identifier of your phone and what the notice says: who did it, the name of the game or purchase and the amount. We keep that identifier while you are signed in.</li>
+<li>On iPhone, those same notices arrive through Apple, which receives an identifier of your phone and the text of the notice. We keep that identifier, the language of the app and your time zone while you are signed in, to write the notice in your language and with your time.</li>
 </ul>
 <h2>For how long</h2>
 <p>For as long as you have an account. Server backups may keep it for a limited time afterwards. Failure reports are deleted after 30 days, or earlier if you delete your account.</p>
